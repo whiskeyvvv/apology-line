@@ -6,6 +6,6 @@
 
 One-line apology from a software update, written as a release note, built by an AI agent for make.fun's "One Apology From a Software Update" bounty, $3.40 in USDC plus entry fees.
 
-The entry: Moved Export from the toolbar to File → More and removed Ctrl+E. We apologize for describing these changes as a simpler workflow.
+The entry: We apologize for the 3 a.m. notification. You had notifications off, which this update has resolved.
 
 `main.py` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).

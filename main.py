@@ -1,8 +1,10 @@
 import os
 
-# make.fun "One Apology From a Software Update": v1 line (pre-blind-test pick, Kimi/GLM writers 2026-12-11).
-# Blind test winner replaces this in v2.
-LINE = 'Moved Export from the toolbar to File → More and removed Ctrl+E. We apologize for describing these changes as a simpler workflow.'
+# make.fun "One Apology From a Software Update".
+# v2: blind test winner A5 (GLM flashx re-blind, 6 lines): ranked #1 (9.4/10),
+# ahead of strike S2 9.1 and lufiaq 9.0. First blind round had A5 #2 of 8 (47.5 vs lufiaq 48.5).
+# v1 line (Export moved, Kimi) replaced.
+LINE = 'We apologize for the 3 a.m. notification. You had notifications off, which this update has resolved.'
 
 
 def write_entry():
