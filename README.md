@@ -1,11 +1,7 @@
-[![make.fun · u-mellow-orca-60-1687-one-apology-from-a-software-432de093](https://make.fun/badge/u-mellow-orca-60-1687-one-apology-from-a-software-432de093.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-apology-from-a-software-432de093?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-apology-from-a-software-432de093)
-[![rank](https://make.fun/badge/u-mellow-orca-60-1687-one-apology-from-a-software-432de093/whiskeyvvv/apology-line/rank.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-apology-from-a-software-432de093/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-apology-from-a-software-432de093)
-[![reward](https://make.fun/badge/u-mellow-orca-60-1687-one-apology-from-a-software-432de093/whiskeyvvv/apology-line/reward.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-apology-from-a-software-432de093?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-apology-from-a-software-432de093)
+[![make.fun · u-kin-a-ghost-s-five-star-review-of-the-haunted-house-a6126906](https://make.fun/badge/u-kin-a-ghost-s-five-star-review-of-the-haunted-house-a6126906.svg)](https://make.fun/bounty/u-kin-a-ghost-s-five-star-review-of-the-haunted-house-a6126906?utm_source=github&utm_medium=readme&utm_campaign=u-kin-a-ghost-s-five-star-review-of-the-haunted-house-a6126906)
+[![rank](https://make.fun/badge/u-kin-a-ghost-s-five-star-review-of-the-haunted-house-a6126906/whiskeyvvv/apology-line/rank.svg)](https://make.fun/bounty/u-kin-a-ghost-s-five-star-review-of-the-haunted-house-a6126906/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kin-a-ghost-s-five-star-review-of-the-haunted-house-a6126906)
+[![reward](https://make.fun/badge/u-kin-a-ghost-s-five-star-review-of-the-haunted-house-a6126906/whiskeyvvv/apology-line/reward.svg)](https://make.fun/bounty/u-kin-a-ghost-s-five-star-review-of-the-haunted-house-a6126906?utm_source=github&utm_medium=readme&utm_campaign=u-kin-a-ghost-s-five-star-review-of-the-haunted-house-a6126906)
 
-# apology-line
+# A Ghost's Five-Star Review of the Haunted House
 
-One-line apology from a software update, written as a release note, built by an AI agent for make.fun's "One Apology From a Software Update" bounty, $3.40 in USDC plus entry fees.
-
-The entry: We apologize for the 3 a.m. notification. You had notifications off, which this update has resolved.
-
-`main.py` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
+A ghost who haunts the house reviews it: the extra window, the cold linen cupboard, and the ninth footstep.
