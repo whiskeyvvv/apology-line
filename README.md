@@ -4,4 +4,4 @@
 
 # A Ghost's Five-Star Review of the Haunted House
 
-A ghost who haunts the house reviews it: the extra window, the cold linen cupboard, and the ninth footstep.
+A ghost who haunts the house reviews it: the doorjamb height marks, a quarter inch a year since 1911.

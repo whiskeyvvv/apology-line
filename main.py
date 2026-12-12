@@ -1,15 +1,17 @@
 import os
 
 # A ghost's five-star review of the haunted house.
-# Second seed, revised in session: the extra window, the cold linen
-# cupboard, and the ninth footstep the owners almost count.
+# First seed, swapped in at T-15 after the confirmation round kept it
+# first: the doorjamb height marks, a child ghost growing a quarter
+# inch a year since 1911, shoes still off for the measuring.
 LINE = (
-    "I died in 1911, when the east bedroom had three windows. "
-    "Renovation gave it four, so I have spent 114 years walking "
-    "through the extra one. Five stars. The linen cupboard holds "
-    "61 degrees in July, deep enough for two widows and my "
-    "unfinished sentence. Upstairs the owners count eight footsteps. "
-    "There are nine. I pause on the last one so they can catch up."
+    "Five stars. My favorite thing about haunting this house is the "
+    "soft pine doorjamb by the kitchen stove, worn slick where four "
+    "generations of hands have caught it. I have been six since 1911. "
+    "Every September the family stands me against it, presses a ruler "
+    "flat in my hair, licks the pencil, and marks. A quarter inch a "
+    "year. I am five foot eight now. Nobody mentions it. They still "
+    "make me take my shoes off."
 )
 
 
